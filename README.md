@@ -1,40 +1,106 @@
-# Machine Learning Projects
+# Human Eye Disease Prediction System
 
-Welcome to the Machine Learning Projects repository! This collection showcases various machine learning projects I've worked on, encompassing a range of domains and techniques.
+An AI-powered deep learning application designed to detect and predict human eye diseases from retinal images using computer vision and machine learning techniques. The system processes medical eye images and classifies possible eye conditions with the help of a trained deep learning model.
 
-## Table of Contents
+---
 
-- [Projects](#projects)
-- [Installation](#installation)
+## Overview
 
-## Projects
+This project focuses on automated eye disease prediction using image-based analysis. The model analyzes retinal or eye scan images and predicts potential diseases based on learned visual patterns.
 
-Below is a list of the projects included in this repository:
+The objective of this project is to demonstrate the practical application of Artificial Intelligence and Deep Learning in the healthcare domain.
 
-1. **Adult Income Prediction**: Predicts whether an individual's income exceeds $50K/yr based on census data.
-2. **Audi Price Prediction**: Analyzes and predicts the prices of Audi cars using a dataset of car features.
-3. **Face, Eye, and Smile Detection**: Implements real-time detection of faces, eyes, and smiles using OpenCV.
-4. **Fruit Recognition**: Classifies different types of fruits using image processing and machine learning techniques.
-5. **Fruits and Vegetable Recognition**: Extends the fruit recognition project to include vegetables.
-6. **Heart Failure Prediction**: Predicts the likelihood of heart failure based on clinical features.
-7. **Human Eye Disease Prediction System**: Diagnoses common eye diseases using image data.
-8. **IVT Data Visualization (NetCDF dataset)**: Visualizes Integrated Vapor Transport data from NetCDF files.
-9. **Music Genre Classification**: Classifies music tracks into genres based on audio features.
-10. **Object Detection with YOLOv4**: Implements object detection in images and videos using the YOLOv4 algorithm.
-11. **Plant Disease Prediction**: Identifies diseases in plants from leaf images.
-12. **Python for Finance**: Analyzes financial data and implements trading strategies using Python.
-13. **Sentiment Analysis**: Analyzes the sentiment of text data, such as movie reviews or tweets.
-14. **Stock Predictor**: Predicts stock prices using machine learning models.
-15. **Weather Dataset Analysis**: Analyzes and visualizes weather data to identify patterns and trends.
+---
 
-Each project is contained within its own directory and includes relevant code, datasets, and documentation.
+## Features
 
-## Installation
+- Eye disease prediction using deep learning
+- Medical image preprocessing
+- Image classification pipeline
+- User-friendly prediction workflow
+- Machine learning–based disease detection
+- Scalable project structure for future improvements
 
-To run any of these projects locally, follow these steps:
+---
 
-1. **Clone the repository**:
+## Tech Stack
 
-   ```bash
-   git clone https://github.com/animesh1012/machineLearning.git
-   cd machineLearning
+- Python
+- TensorFlow
+- Keras
+- OpenCV
+- NumPy
+- Pandas
+- Scikit-learn
+- Flask
+
+---
+
+## Project Structure
+
+Human-Eye-Disease-Prediction/
+│
+├── dataset/
+├── model/
+├── static/
+├── templates/
+├── screenshots/
+├── app.py
+├── requirements.txt
+├── README.md
+└── trained_model.h5
+
+## How It Works
+
+1. User uploads an eye or retinal image
+2. Image preprocessing is applied
+3. The trained deep learning model analyzes the image
+4. Disease prediction is generated
+5. The prediction result is displayed to the user
+
+
+## Screenshots
+
+### Home Page
+
+Add a screenshot inside the screenshots folder and update the file name below.
+
+![Home Page](screenshots/home.png)
+
+### Prediction Result
+![Prediction Result](screenshots/result.png)
+
+## Future Improvements
+
+- Improve model accuracy with larger datasets
+- Add support for multiple eye diseases
+- Deploy application on cloud platforms
+- Add authentication and user accounts
+- Integrate real-time image capture
+- Add detailed medical reports
+
+## Learning Outcomes
+
+This project helped in understanding:
+
+- Deep learning workflows
+- Medical image classification
+- Computer vision concepts
+- Model training and evaluation
+- Flask-based deployment
+- End-to-end AI application development
+
+## Disclaimer
+
+This project is developed for educational and research purposes only. It should not be considered a substitute for professional medical diagnosis.
+
+## Author
+
+Tanishka Goel
+
+---
+
+## License
+
+This project is open-source and available under the MIT License.
+````
